@@ -69,7 +69,7 @@ layout: papercut-homepage
           <figcaption><div class="media-caption"><h3 id="project-title-{{ project.id }}">{{ project.title }}</h3></div><button type="button" class="expand-media" data-project="{{ project.id }}" aria-label="Expand {{ project.title }}" hidden>Expand ↗</button></figcaption>
           <p class="media-error" hidden>Video unavailable. <a href="{{ project.media_src | relative_url }}" target="_blank" rel="noopener noreferrer">Open video ↗</a></p>
         </figure>
-          {% if project.id == 'robosyn' %}<p class="project-stamp project-stamp--ranking"><span class="venue-stack">NeurIPS<small>2026</small></span><strong>#11</strong></p>{% elsif project.id == 'wrist' %}<p class="project-stamp"><strong>ICRA</strong><span>2027<br>UNDER REVIEW</span></p>{% else %}<p class="project-stamp project-stamp--ranking"><span class="venue-stack">ICRA<small>2026</small></span><strong>#17</strong></p>{% endif %}
+          {% if project.id == 'robosyn' %}<p class="project-stamp project-stamp--ranking"><span class="venue-stack">NeurIPS<small>2026</small></span><strong aria-label="3rd in the finals">#3</strong></p>{% elsif project.id == 'wrist' %}<p class="project-stamp"><strong>ICRA</strong><span>2027<br>UNDER REVIEW</span></p>{% else %}<p class="project-stamp project-stamp--ranking"><span class="venue-stack">ICRA<small>2026</small></span><strong>#17</strong></p>{% endif %}
         <div class="project-info">
           <p class="project-summary">{{ project.summary | escape }}</p>
           <div class="project-meta"><p class="project-period">{{ project.meta | split: ' · ' | first }}</p>{% if project.authors != '' %}<p class="authors">{{ project.authors | escape | replace: "Yifan Liu", "<strong>Yifan Liu</strong>" }}</p>{% endif %}</div>

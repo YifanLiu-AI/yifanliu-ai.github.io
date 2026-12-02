@@ -2,7 +2,7 @@
   {
     "id": "robosyn",
     "title": "RoboSyn Challenge",
-    "meta": "August–October 2026 · MIAA-HCC · Simulation: Global #11 · Finalist",
+    "meta": "August–October 2026 · MIAA-HCC · Finals: #3 (Second Prize) · Simulation: Global #11",
     "authors": "Zepeng Lin, Yifan Liu, Wei Shan, Yinuo Ge, Muyang Li",
     "url": "https://robosyn-bench.net/",
     "code_url": "https://github.com/innovationasuna/RoboSynChallenge_MIAA-HCC",
@@ -12,7 +12,7 @@
     "media_src": "https://robosyn-bench.net/static/assets/real-evaluation-videos/cobotmagic_Real_sample_loading.mp4",
     "media_alt": "Sample loading",
     "media_ratio": "16 / 9",
-    "summary": "Team MIAA-HCC · pi0.5 SFT; perception and planning with policy residual corrections.",
+    "summary": "Team MIAA-HCC won Second Prize and placed 3rd in the finals using pi0.5 SFT, perception and planning, and policy residual corrections.",
     "poster": "/assets/img/robosyn-sample-loading-poster.webp",
     "animated_preview": "/assets/video/robosyn-sample-loading-3x.gif"
   },
