@@ -1,6 +1,5 @@
 (() => {
   "use strict";
-  const root = document.documentElement;
   const videos = [...document.querySelectorAll(".project-media video")];
 
   if ("IntersectionObserver" in window) {
@@ -112,5 +111,4 @@
     document.body.classList.remove("dialog-open");
     trigger?.focus({ preventScroll: true });
   });
-  root.classList.add("has-media-dialog");
 })();
