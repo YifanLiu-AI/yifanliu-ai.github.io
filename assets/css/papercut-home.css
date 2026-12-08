@@ -1,31 +1,38 @@
 /* Responsive website composition using papercut-primitives.css.
    Layout adaptations: natural document flow, readable body copy and mobile stacking. */
+@font-face {
+  font-family: "Newsreader";
+  src: url("../fonts/Newsreader-Latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: block;
+}
+:root {
+  --paper-text: "Newsreader", "Papercut Arrows";
+  --page-width: 1000px;
+  --page-gutter: clamp(20px, 4vw, 30px);
+}
 * {
   box-sizing: border-box;
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 76px;
 }
 body {
   margin: 0;
   background: var(--paper);
   color: var(--text);
-  font: 500 17px/1.55 var(--display);
+  font: 400 16px/1.5 var(--paper-text);
   -webkit-font-smoothing: antialiased;
 }
 /* Keep the homepage's typefaces when browser styles assign fonts to every element. */
 :root,
 #top,
 #top :where(*) {
-  font-family: var(--papercut-typeface, var(--display)) !important;
-}
-:root {
-  --page-width: 1160px;
+  font-family: var(--papercut-typeface, var(--paper-text)) !important;
 }
 .riso,
-.news-date b,
-.media-caption h3 {
+.news-date b {
   --papercut-typeface: var(--display);
 }
 .mono,
@@ -133,9 +140,9 @@ figure {
 }
 .masthead {
   max-width: var(--page-width);
-  height: 68px;
+  height: 54px;
   margin: auto;
-  padding: 0 64px;
+  padding-inline: var(--page-gutter);
   display: flex;
   align-items: center;
   gap: 36px;
@@ -153,7 +160,7 @@ figure {
   transform: translateY(calc(-100% - 6px));
 }
 .wordmark {
-  font-size: 36px;
+  font-size: 24px;
   text-decoration: none;
   line-height: 1;
 }
@@ -240,10 +247,10 @@ main,
   margin: auto;
 }
 .cover {
-  padding: 30px 64px 34px;
+  padding: 22px var(--page-gutter) 26px;
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  column-gap: 36px;
+  column-gap: 24px;
   align-items: center;
   min-height: 0;
 }
@@ -251,23 +258,21 @@ main,
   container-type: inline-size;
 }
 .cover h1 {
-  font-size: min(12.5vw, 154px, 31cqi);
+  font-size: min(clamp(40px, 5.2vw, 56px), 31cqi);
   font-weight: 800;
   line-height: 1;
-  margin: 0 0 22px -4px;
+  margin: 0 0 13px;
   overflow-wrap: anywhere;
 }
 h1 .riso {
   display: block;
   line-height: 1;
-  --ink-x: 6px;
-  --ink-y: -4px;
+  --ink-x: 3px;
+  --ink-y: -2px;
 }
 .research-statement {
-  font-size: 22px;
-  line-height: 1.35;
-  letter-spacing: -0.01em;
-  max-width: 440px;
+  font-size: 17px;
+  line-height: 1.45;
 }
 .research-statement strong {
   font-weight: 750;
@@ -275,22 +280,22 @@ h1 .riso {
 
 .portrait-collage {
   position: relative;
-  min-height: 328px;
+  min-height: 232px;
 }
 .halftone-disc {
   position: absolute;
   top: 0;
-  right: 0;
-  width: 360px;
+  right: max(0px, calc((100% - 274px) / 2));
+  width: 245px;
   height: auto;
   max-width: none;
   mix-blend-mode: multiply;
   pointer-events: none;
 }
 .portrait-print {
-  width: 280px;
-  padding: 13px 13px 10px;
-  margin: 22px auto 0;
+  width: 188px;
+  padding: 9px;
+  margin: 15px auto 0;
   --paper-rotation: 3deg;
 }
 .portrait-image {
@@ -318,13 +323,13 @@ h1 .riso {
 }
 
 .bio-line {
-  margin-top: 18px;
+  margin-top: 8px;
   max-width: 470px;
 }
 .bio-line p {
   max-width: 850px;
   font-size: 16px;
-  line-height: 1.7;
+  line-height: 1.5;
 }
 .cut-line {
   position: absolute;
@@ -339,7 +344,7 @@ h1 .riso {
 }
 .cut-line svg {
   position: absolute;
-  left: 64px;
+  left: var(--page-gutter);
   top: -13px;
   width: 40px;
   height: 25px;
@@ -350,13 +355,15 @@ h1 .riso {
   background: var(--paper);
 }
 .section {
-  padding: 40px 64px 24px;
+  padding: 27px var(--page-gutter) 18px;
 }
 .section-top {
-  margin-bottom: 28px;
+  margin-bottom: 17px;
 }
 .section-top h2 {
-  font-size: 64px;
+  font-size: 28px;
+  --ink-x: 2px;
+  --ink-y: -1px;
   width: max-content;
   scroll-margin-top: 0;
 }
@@ -366,12 +373,12 @@ h1 .riso {
   padding: 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 26px;
+  gap: 18px;
 }
 /* Selected B: upstream Workshop Ticket date column and perforation. */
 .news-scrap {
   display: grid;
-  grid-template-columns: 92px minmax(0, 1fr);
+  grid-template-columns: 65px minmax(0, 1fr);
   --paper-rotation: 0deg;
 }
 .news-date {
@@ -387,7 +394,7 @@ h1 .riso {
   letter-spacing: .06em;
 }
 .news-date b {
-  font: 800 42px/1 var(--display);
+  font: 800 29px/1 var(--display);
   letter-spacing: -.04em;
 }
 .news-date small {
@@ -400,53 +407,49 @@ h1 .riso {
 }
 .news-copy {
   min-width: 0;
-  padding: 24px;
+  padding: 13px 15px;
 }
 .news-heading {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 12px;
-  margin-bottom: 14px;
+  margin-bottom: 5px;
 }
 .news-heading h3 {
-  font-size: 27px;
-  font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: -.025em;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.2;
   overflow-wrap: anywhere;
 }
 .news-heading img {
-  flex: 0 0 80px;
-  width: 80px;
-  height: 32px;
+  flex: 0 0 60px;
+  width: 60px;
+  height: 24px;
   object-fit: contain;
   object-position: right;
 }
 .news-result {
-  font-size: 17px;
-  line-height: 1.35;
-  font-weight: 750;
-  margin-bottom: 8px;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-bottom: 3px;
 }
 .news-detail {
   font-size: 16px;
-  line-height: 1.55;
-}
-.experience {
-  padding-top: 44px;
+  line-height: 1.45;
 }
 .experience-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px;
+  gap: 20px;
 }
 .intern-ticket {
   --paper-rotation: -0.8deg;
   --badge-ink: var(--blue);
 }
 .intern-ticket .badge-band {
-  height: 42px;
+  height: 26px;
 }
 .intern-ticket--slai {
   --paper-rotation: 0.8deg;
@@ -455,7 +458,7 @@ h1 .riso {
   color: var(--ticket-ink);
 }
 .ticket-body {
-  padding: 16px 24px 22px;
+  padding: 12px 16px 15px;
 }
 .ticket-strip {
   display: flex;
@@ -464,13 +467,13 @@ h1 .riso {
   align-items: baseline;
   font-size: 13px;
   letter-spacing: 0.025em;
-  margin-bottom: 16px;
+  margin-bottom: 9px;
 }
 .institution-heading {
-  margin: 0 0 16px;
+  margin: 0 0 10px;
 }
 .institution-logo {
-  height: 56px;
+  height: 38px;
   width: auto;
   max-width: 100%;
   object-fit: contain;
@@ -494,15 +497,14 @@ h1 .riso {
   color: #702047;
 }
 .projects {
-  padding-top: 44px;
-  padding-bottom: 36px;
+  padding-bottom: 26px;
 }
 .project-list {
   display: grid;
-  gap: 36px;
+  gap: 26px;
 }
 .project {
-  padding-bottom: 32px;
+  padding-bottom: 22px;
   border-bottom: 1px solid var(--rule);
   scroll-margin-top: 0;
 }
@@ -512,15 +514,15 @@ h1 .riso {
 }
 .project-body {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   grid-template-areas: "media stamp" "media info";
   grid-template-rows: auto 1fr;
-  gap: 0 36px;
+  gap: 0 24px;
   align-items: start;
 }
 .project-media {
   grid-area: media;
-  padding: 12px;
+  padding: 9px;
   --paper-rotation: -1deg;
 }
 .media-frame {
@@ -549,7 +551,7 @@ h1 .riso {
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  padding: 14px 4px 4px;
+  padding: 8px 4px 4px;
   font: 400 12px/1.4 var(--mono);
 }
 .media-caption {
@@ -559,8 +561,8 @@ h1 .riso {
   gap: 4px 10px;
 }
 .media-caption h3 {
-  font: 750 26px/1.2 var(--display);
-  letter-spacing: -0.025em;
+  font: 700 19px/1.2 var(--paper-text);
+  --papercut-typeface: var(--paper-text);
 }
 .expand-media {
   border: 0;
@@ -584,15 +586,15 @@ h1 .riso {
 .project-stamp {
   grid-area: stamp;
   justify-self: start;
-  margin: 3px 0 20px;
+  margin: 3px 0 10px;
 }
 .project-summary {
-  font-size: 18px;
-  line-height: 1.65;
+  font-size: 16px;
+  line-height: 1.5;
 }
 .project-meta {
-  margin-top: 16px;
-  padding-top: 12px;
+  margin-top: 9px;
+  padding-top: 7px;
   border-top: 1px dashed var(--rule);
   font-size: 15px;
   line-height: 1.6;
@@ -611,12 +613,12 @@ h1 .riso {
 .project-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px 22px;
-  margin-top: 22px;
+  gap: 5px 14px;
+  margin-top: 10px;
   font: 700 13px/1.5 var(--mono);
 }
 .project--wrist .project-body {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   grid-template-areas: "stamp media" "info media";
 }
 .project--wrist .project-media {
@@ -643,17 +645,17 @@ h1 .riso {
 .footer {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 44px;
+  gap: 20px;
   align-items: center;
-  padding: 48px 64px 24px;
+  padding: 26px var(--page-gutter) 20px;
 }
 .footer h2 {
-  font-size: 64px;
+  font-size: 32px;
   line-height: 1.06;
   width: max-content;
 }
 .contact-scrap {
-  padding: 28px 30px;
+  padding: 15px 18px;
   --paper-rotation: -1.5deg;
   width: 100%;
   max-width: 480px;
@@ -675,7 +677,7 @@ h1 .riso {
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  padding-top: 25px;
+  padding-top: 8px;
   font-size: 11px;
   color: var(--fine);
 }
@@ -830,55 +832,20 @@ body.dialog-open {
 }
 @media (max-width: 1100px) and (min-width: 768px) {
   .masthead {
-    padding: 0 40px;
     gap: 24px;
   }
   nav {
     gap: 24px;
   }
   .cover {
-    padding: 32px 40px 36px;
     gap: 20px;
-    min-height: 0;
-  }
-  .cover h1 {
-    font-size: min(12vw, 31cqi);
-  }
-  .portrait-print {
-    width: 225px;
-    margin: 24px auto 0;
-  }
-  .portrait-collage {
-    min-height: 310px;
-  }
-  .halftone-disc {
-    width: 300px;
-    right: -15px;
-    top: 0;
-  }
-  .section,
-  .footer {
-    padding-left: 40px;
-    padding-right: 40px;
-  }
-  .section-top h2,
-  .footer h2 {
-    font-size: 60px;
   }
   .project-body,
   .project--wrist .project-body {
-    gap: 0 30px;
-  }
-  .project-summary {
-    font-size: 17px;
-  }
-  .cut-line svg {
-    left: 40px;
+    gap: 0 20px;
   }
 }
-@media (min-width: 768px) and (max-width: 1050px) {
-  .news-scrap { grid-template-columns: 76px minmax(0, 1fr); }
-  .news-copy { padding: 20px; }
+@media (min-width: 768px) and (max-width: 880px) {
   .news-heading { flex-direction: column; }
   .news-heading img { flex-basis: auto; object-position: left; }
 }
@@ -890,8 +857,8 @@ body.dialog-open {
     scroll-padding-top: 74px;
   }
   .masthead {
-    height: 56px;
-    padding: 10px 24px 9px;
+    height: 50px;
+    padding-block: 6px;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
   }
@@ -920,111 +887,72 @@ body.dialog-open {
     min-height: 36px;
   }
   .cover {
-    padding: 28px 24px 32px;
+    padding-block: 19px 23px;
     grid-template-columns: 1fr;
     gap: 0;
     min-height: 0;
   }
   .cover h1 {
-    font-size: min(25vw, 148px, 31cqi);
-    margin: 0 0 20px -2px;
-  }
-  h1 .riso {
-    --ink-x: 4px;
-    --ink-y: -2px;
-  }
-  .research-statement {
-    font-size: 21px;
-    line-height: 1.4;
-    max-width: 400px;
-  }
-  .desktop-break {
-    display: none;
+    font-size: clamp(36px, 9vw, 46px);
+    margin-bottom: 11px;
   }
 
   .portrait-collage {
     width: 100%;
-    max-width: 480px;
-    min-height: 290px;
-    margin: 26px auto 0;
+    max-width: 290px;
+    min-height: 182px;
+    margin: 14px auto 0;
   }
   .portrait-print {
-    width: 225px;
+    width: 148px;
     max-width: calc(100% - 24px);
-    margin: 12px auto 0;
-    padding: 10px;
+    margin: 10px auto 0;
+    padding: 7px;
   }
 
   .halftone-disc {
-    width: 280px;
-    right: 0;
-    top: 0;
-  }
-  .bio-line {
-    margin-top: 16px;
-  }
-  .bio-line p {
-    font-size: 16px;
-    line-height: 1.65;
-  }
-  .cut-line svg {
-    left: 24px;
+    width: 186px;
+    right: max(0px, calc((100% - 212px) / 2));
   }
   .section {
-    padding: 32px 24px 20px;
-  }
-  .section-top {
-    margin-bottom: 26px;
-  }
-  .section-top h2 {
-    font-size: clamp(44px, 12vw, 64px);
-    scroll-margin-top: 0;
+    padding-block: 23px 15px;
   }
   .news-grid,
   .experience-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 26px;
+    gap: 18px;
   }
   .news-scrap {
     grid-template-columns: 62px minmax(0, 1fr);
   }
   .news-copy {
-    padding: 20px 16px;
+    padding: 12px 14px;
   }
   .news-heading {
     flex-wrap: wrap;
     gap: 10px;
-    margin-bottom: 12px;
+    margin-bottom: 5px;
   }
   .news-heading h3 {
-    font-size: 25px;
-    flex: 1 1 130px;
+    font-size: 18px;
+    flex: 1 1 110px;
   }
   .news-heading img {
-    flex-basis: 62px;
-    width: 62px;
-    height: 28px;
+    flex-basis: 52px;
+    width: 52px;
+    height: 22px;
     object-position: left;
   }
   .news-date {
     font-size: 11px;
   }
-  .news-date b {
-    font-size: 34px;
-  }
   .ticket-body {
-    padding: 16px 22px 20px;
+    padding: 12px 15px 15px;
   }
   .ticket-strip {
     font-size: 12px;
     gap: 10px;
-    margin-bottom: 14px;
-  }
-  .institution-logo {
-    height: 56px;
-  }
-  .institution-heading {
-    margin-bottom: 16px;
+    margin-bottom: 9px;
   }
   .ticket-advisor {
     gap: 7px 12px;
@@ -1033,10 +961,10 @@ body.dialog-open {
     font-size: 15px;
   }
   .project-list {
-    gap: 36px;
+    gap: 24px;
   }
   .project {
-    padding-bottom: 28px;
+    padding-bottom: 21px;
     scroll-margin-top: 0;
   }
   .project-body,
@@ -1044,7 +972,7 @@ body.dialog-open {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "media" "stamp" "info";
     grid-template-rows: auto;
-    gap: 24px;
+    gap: 14px;
   }
   .project--wrist .project-media,
   .project--wrist .project-info {
@@ -1056,17 +984,17 @@ body.dialog-open {
   .project-media figcaption {
     font-size: 11px;
     gap: 5px;
-    padding-top: 12px;
+    padding-top: 7px;
   }
   .media-caption h3 {
-    font-size: 22px;
+    font-size: 18px;
   }
   .expand-media {
     min-height: 44px;
     font-size: 11px;
   }
   .project-stamp {
-    margin: 3px 0 24px;
+    margin: 3px 0 12px;
   }
   .project-stamp strong {
     font-size: 32px;
@@ -1074,25 +1002,19 @@ body.dialog-open {
   .project-stamp--ranking strong {
     font-size: 38px;
   }
-  .project-summary {
-    font-size: 17px;
-  }
   .project-links {
     font-size: 12px;
     gap: 14px 18px;
   }
   .footer {
-    padding: 36px 24px 24px;
+    padding-block: 24px 20px;
     grid-template-columns: minmax(0, 1fr);
-    gap: 36px;
-  }
-  .footer h2 {
-    font-size: clamp(46px, 13vw, 68px);
+    gap: 19px;
   }
   .contact-scrap {
     justify-self: start;
     max-width: 95%;
-    padding: 22px;
+    padding: 15px;
     margin-left: 5px;
   }
   .contact-scrap .email {
@@ -1130,23 +1052,8 @@ body.dialog-open {
   }
 }
 @media (max-width: 374px) {
-  .masthead,
-  .cover,
-  .section,
-  .footer {
-    padding-inline: 20px;
-  }
-  .cut-line svg {
-    left: 20px;
-  }
-  .portrait-collage {
-    min-height: 280px;
-  }
-  .halftone-disc {
-    width: 290px;
-  }
   .ticket-body {
-    padding: 18px 20px 23px;
+    padding-inline: 14px;
   }
   .ticket-strip {
     font-size: 11px;
