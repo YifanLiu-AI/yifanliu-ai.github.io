@@ -20,6 +20,9 @@ body {
 #top :where(*) {
   font-family: var(--papercut-typeface, var(--display)) !important;
 }
+:root {
+  --page-width: 1160px;
+}
 .riso,
 .news-date b,
 .media-caption h3 {
@@ -129,7 +132,7 @@ figure {
   isolation: isolate;
 }
 .masthead {
-  max-width: 1280px;
+  max-width: var(--page-width);
   height: 68px;
   margin: auto;
   padding: 0 64px;
@@ -233,24 +236,26 @@ nav a[aria-current]::after {
 }
 main,
 .footer {
-  max-width: 1280px;
+  max-width: var(--page-width);
   margin: auto;
 }
 .cover {
-  padding: 36px 64px 40px;
+  padding: 30px 64px 34px;
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   column-gap: 36px;
   align-items: center;
   min-height: 0;
 }
+.cover-heading {
+  container-type: inline-size;
+}
 .cover h1 {
-  font-size: clamp(100px, 12.5vw, 164px);
+  font-size: min(12.5vw, 154px, 31cqi);
   font-weight: 800;
   line-height: 1;
-  width: max-content;
   margin: 0 0 22px -4px;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 h1 .riso {
   display: block;
@@ -270,7 +275,7 @@ h1 .riso {
 
 .portrait-collage {
   position: relative;
-  min-height: 350px;
+  min-height: 328px;
 }
 .halftone-disc {
   position: absolute;
@@ -837,7 +842,7 @@ body.dialog-open {
     min-height: 0;
   }
   .cover h1 {
-    font-size: 12vw;
+    font-size: min(12vw, 31cqi);
   }
   .portrait-print {
     width: 225px;
@@ -921,7 +926,7 @@ body.dialog-open {
     min-height: 0;
   }
   .cover h1 {
-    font-size: clamp(72px, 25vw, 148px);
+    font-size: min(25vw, 148px, 31cqi);
     margin: 0 0 20px -2px;
   }
   h1 .riso {
@@ -1125,12 +1130,14 @@ body.dialog-open {
   }
 }
 @media (max-width: 374px) {
-  .masthead {
-    padding-left: 20px;
-    padding-right: 20px;
+  .masthead,
+  .cover,
+  .section,
+  .footer {
+    padding-inline: 20px;
   }
-  .cover h1 {
-    font-size: 25vw;
+  .cut-line svg {
+    left: 20px;
   }
   .portrait-collage {
     min-height: 280px;
