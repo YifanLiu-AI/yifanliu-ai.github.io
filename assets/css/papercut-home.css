@@ -247,18 +247,21 @@ main,
   margin: auto;
 }
 .cover {
-  padding: 14px var(--page-gutter) 16px;
+  padding: 22px var(--page-gutter) 26px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(156px, 24%);
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   column-gap: 24px;
   align-items: center;
   min-height: 0;
 }
+.cover-heading {
+  container-type: inline-size;
+}
 .cover h1 {
-  font-size: clamp(40px, 4.7vw, 48px);
+  font-size: min(clamp(40px, 5.2vw, 56px), 31cqi);
   font-weight: 800;
   line-height: 1;
-  margin: 0 0 8px;
+  margin: 0 0 13px;
   overflow-wrap: anywhere;
 }
 h1 .riso {
@@ -277,22 +280,22 @@ h1 .riso {
 
 .portrait-collage {
   position: relative;
-  min-height: 160px;
+  min-height: 232px;
 }
 .halftone-disc {
   position: absolute;
   top: 0;
-  right: max(0px, calc((100% - 190px) / 2));
-  width: 170px;
+  right: max(0px, calc((100% - 274px) / 2));
+  width: 245px;
   height: auto;
   max-width: none;
   mix-blend-mode: multiply;
   pointer-events: none;
 }
 .portrait-print {
-  width: 136px;
-  padding: 7px;
-  margin: 9px auto 0;
+  width: 188px;
+  padding: 9px;
+  margin: 15px auto 0;
   --paper-rotation: 3deg;
 }
 .portrait-image {
@@ -321,17 +324,12 @@ h1 .riso {
 
 .bio-line {
   margin-top: 8px;
-  max-width: 620px;
+  max-width: 470px;
 }
 .bio-line p {
   max-width: 850px;
   font-size: 16px;
   line-height: 1.5;
-}
-.cover-contact {
-  display: flex;
-  gap: 16px;
-  margin-top: 6px;
 }
 .cut-line {
   position: absolute;
@@ -357,10 +355,10 @@ h1 .riso {
   background: var(--paper);
 }
 .section {
-  padding: 20px var(--page-gutter) 10px;
+  padding: 27px var(--page-gutter) 18px;
 }
 .section-top {
-  margin-bottom: 9px;
+  margin-bottom: 17px;
 }
 .section-top h2 {
   font-size: 28px;
@@ -375,7 +373,7 @@ h1 .riso {
   padding: 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
+  gap: 18px;
 }
 /* Selected B: upstream Workshop Ticket date column and perforation. */
 .news-scrap {
@@ -388,7 +386,7 @@ h1 .riso {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1px;
+  gap: 4px;
   margin: 5px 0 5px 5px;
   border-right: 2px dashed var(--blue);
   color: var(--pink-text);
@@ -396,7 +394,7 @@ h1 .riso {
   letter-spacing: .06em;
 }
 .news-date b {
-  font: 800 25px/1 var(--display);
+  font: 800 29px/1 var(--display);
   letter-spacing: -.04em;
 }
 .news-date small {
@@ -409,7 +407,7 @@ h1 .riso {
 }
 .news-copy {
   min-width: 0;
-  padding: 8px 12px;
+  padding: 13px 15px;
 }
 .news-heading {
   display: flex;
@@ -419,7 +417,7 @@ h1 .riso {
   margin-bottom: 5px;
 }
 .news-heading h3 {
-  font-size: 18px;
+  font-size: 19px;
   font-weight: 700;
   line-height: 1.2;
   overflow-wrap: anywhere;
@@ -431,9 +429,15 @@ h1 .riso {
   object-fit: contain;
   object-position: right;
 }
-.news-detail {
+.news-result {
   font-size: 16px;
   line-height: 1.4;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+.news-detail {
+  font-size: 16px;
+  line-height: 1.45;
 }
 .experience-grid {
   display: grid;
@@ -445,7 +449,7 @@ h1 .riso {
   --badge-ink: var(--blue);
 }
 .intern-ticket .badge-band {
-  height: 14px;
+  height: 26px;
 }
 .intern-ticket--slai {
   --paper-rotation: 0.8deg;
@@ -454,24 +458,22 @@ h1 .riso {
   color: var(--ticket-ink);
 }
 .ticket-body {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "institution period" "advisor advisor";
-  align-items: center;
-  gap: 4px 12px;
-  padding: 7px 13px 9px;
+  padding: 12px 16px 15px;
 }
 .ticket-strip {
-  grid-area: period;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: baseline;
   font-size: 13px;
   letter-spacing: 0.025em;
-  white-space: nowrap;
+  margin-bottom: 9px;
 }
 .institution-heading {
-  grid-area: institution;
+  margin: 0 0 10px;
 }
 .institution-logo {
-  height: 31px;
+  height: 38px;
   width: auto;
   max-width: 100%;
   object-fit: contain;
@@ -479,7 +481,6 @@ h1 .riso {
   mix-blend-mode: multiply;
 }
 .ticket-advisor {
-  grid-area: advisor;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -513,8 +514,9 @@ h1 .riso {
 }
 .project-body {
   display: grid;
-  grid-template-columns: minmax(0, 0.55fr) minmax(0, 1fr);
-  grid-template-areas: "media info";
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  grid-template-areas: "media stamp" "media info";
+  grid-template-rows: auto 1fr;
   gap: 0 24px;
   align-items: start;
 }
@@ -522,13 +524,6 @@ h1 .riso {
   grid-area: media;
   padding: 9px;
   --paper-rotation: -1deg;
-}
-.project-print {
-  position: relative;
-}
-.project-print :is(.tape--voices-a, .tape--voices-b, .tape--facts-a) {
-  --tape-top: 12px;
-  --tape-height: 14px;
 }
 .media-frame {
   aspect-ratio: 16/9;
@@ -556,7 +551,7 @@ h1 .riso {
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  padding: 1px 3px 6px;
+  padding: 8px 4px 4px;
   font: 400 12px/1.4 var(--mono);
 }
 .media-caption {
@@ -589,29 +584,9 @@ h1 .riso {
   min-width: 0;
 }
 .project-stamp {
-  position: absolute;
-  top: 9px;
-  right: 9px;
-  z-index: 7;
-  margin: 0;
-  padding: 4px 7px;
-  border-width: 2px;
-  outline-offset: 2px;
-  gap: 11px;
-  background: #fbf8f1ed;
-  mix-blend-mode: normal;
-  pointer-events: none;
-}
-.project-stamp strong,
-.project--wrist .project-stamp strong {
-  font-size: 24px;
-}
-.project-stamp--ranking .venue-stack {
-  font-size: 17px;
-  gap: 3px;
-}
-.project-stamp--ranking .venue-stack small {
-  font-size: 11px;
+  grid-area: stamp;
+  justify-self: start;
+  margin: 3px 0 10px;
 }
 .project-summary {
   font-size: 16px;
@@ -643,8 +618,8 @@ h1 .riso {
   font: 700 13px/1.5 var(--mono);
 }
 .project--wrist .project-body {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr);
-  grid-template-areas: "info media";
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  grid-template-areas: "stamp media" "info media";
 }
 .project--wrist .project-media {
   order: 2;
@@ -660,6 +635,9 @@ h1 .riso {
 .project--wrist .project-stamp {
   rotate: -3deg;
   color: var(--text);
+}
+.project--wrist .project-stamp strong {
+  font-size: 30px;
 }
 .project--lehome .project-stamp {
   rotate: -2deg;
@@ -909,69 +887,46 @@ body.dialog-open {
     min-height: 36px;
   }
   .cover {
-    padding-block: 15px 17px;
-    grid-template-columns: minmax(0, 1fr) clamp(78px, 26vw, 110px);
-    column-gap: 12px;
-    row-gap: 4px;
-    align-items: start;
-  }
-  .cover-heading {
-    display: contents;
+    padding-block: 19px 23px;
+    grid-template-columns: 1fr;
+    gap: 0;
+    min-height: 0;
   }
   .cover h1 {
     font-size: clamp(36px, 9vw, 46px);
-    grid-area: 1 / 1;
-    align-self: end;
-    margin-bottom: 0;
-  }
-  .research-statement {
-    grid-area: 2 / 1;
-  }
-  .bio-line {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    margin-top: 4px;
-  }
-  .cover-contact {
-    grid-column: 1 / -1;
-    grid-row: 4;
-    margin-top: 0;
+    margin-bottom: 11px;
   }
 
   .portrait-collage {
-    grid-area: 1 / 2 / 3;
     width: 100%;
-    min-height: 0;
-    aspect-ratio: 1;
-    margin: 0;
+    max-width: 290px;
+    min-height: 182px;
+    margin: 14px auto 0;
   }
   .portrait-print {
-    width: 82%;
-    margin: 5px auto 0;
-    padding: 4px;
+    width: 148px;
+    max-width: calc(100% - 24px);
+    margin: 10px auto 0;
+    padding: 7px;
   }
 
   .halftone-disc {
-    width: 100%;
-    right: 0;
-  }
-  .portrait-print .tape {
-    width: 32px;
-    height: 13px;
+    width: 186px;
+    right: max(0px, calc((100% - 212px) / 2));
   }
   .section {
-    padding-block: 19px 12px;
+    padding-block: 23px 15px;
   }
   .news-grid,
   .experience-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
+    gap: 18px;
   }
   .news-scrap {
     grid-template-columns: 62px minmax(0, 1fr);
   }
   .news-copy {
-    padding: 9px 11px;
+    padding: 12px 14px;
   }
   .news-heading {
     flex-wrap: wrap;
@@ -991,8 +946,13 @@ body.dialog-open {
   .news-date {
     font-size: 11px;
   }
+  .ticket-body {
+    padding: 12px 15px 15px;
+  }
   .ticket-strip {
     font-size: 12px;
+    gap: 10px;
+    margin-bottom: 9px;
   }
   .ticket-advisor {
     gap: 7px 12px;
@@ -1010,7 +970,8 @@ body.dialog-open {
   .project-body,
   .project--wrist .project-body {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "media" "info";
+    grid-template-areas: "media" "stamp" "info";
+    grid-template-rows: auto;
     gap: 14px;
   }
   .project--wrist .project-media,
@@ -1023,6 +984,7 @@ body.dialog-open {
   .project-media figcaption {
     font-size: 11px;
     gap: 5px;
+    padding-top: 7px;
   }
   .media-caption h3 {
     font-size: 18px;
@@ -1032,7 +994,13 @@ body.dialog-open {
     font-size: 11px;
   }
   .project-stamp {
-    gap: 8px;
+    margin: 3px 0 12px;
+  }
+  .project-stamp strong {
+    font-size: 32px;
+  }
+  .project-stamp--ranking strong {
+    font-size: 38px;
   }
   .project-links {
     font-size: 12px;
@@ -1090,28 +1058,55 @@ body.dialog-open {
   .ticket-strip {
     font-size: 11px;
   }
+  .institution-logo {
+    height: 48px;
+  }
 }
 /* Keep the selected C stamp within narrow columns without changing its hierarchy. */
 @media (min-width: 768px) and (max-width: 950px), (max-width: 374px) {
   .project-stamp--ranking {
-    gap: 10px;
+    gap: 16px;
+    padding: 9px 12px;
+  }
+  .project-stamp--ranking .venue-stack {
+    font-size: 20px;
   }
   .project-stamp--ranking strong {
-    padding-left: 9px;
+    font-size: 32px;
+    padding-left: 16px;
   }
 }
-/* On portrait phones, give the summary space below the print. */
+/* A portrait phone reads as a stack of media prints. The single stamp moves
+   onto the image; full project context remains in the desktop composition. */
 @media (max-width: 767px) and (orientation: portrait) {
   .project-body,
   .project--wrist .project-body {
     display: block;
     position: relative;
   }
-  .project-list {
-    gap: 20px;
+  .project {
+    border: 0;
+    padding-bottom: 0;
   }
-  .project-info {
-    padding-top: 10px;
+  .project-list {
+    gap: 32px;
+  }
+  :root.has-media-dialog .project-info {
+    display: none;
+  }
+  .project-stamp {
+    position: absolute;
+    top: 20px;
+    right: 18px;
+    z-index: 5;
+    margin: 0;
+    padding: 5px 7px;
+    gap: 8px;
+    border-width: 2px;
+    outline-offset: 2px;
+    background: #fbf8f1e8;
+    mix-blend-mode: normal;
+    pointer-events: none;
   }
   .project-stamp--ranking .venue-stack {
     font-size: 13px;
@@ -1168,6 +1163,7 @@ body.dialog-open {
   .project {
     break-inside: avoid;
   }
+  :root.has-media-dialog .project-info,
   .project-info {
     display: block;
   }
