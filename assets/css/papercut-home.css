@@ -1,13 +1,6 @@
 /* Responsive website composition using papercut-primitives.css.
    Layout adaptations: natural document flow, readable body copy and mobile stacking. */
-@font-face {
-  font-family: "Newsreader";
-  src: url("../fonts/Newsreader-Latin.woff2") format("woff2");
-  font-weight: 200 800;
-  font-display: block;
-}
 :root {
-  --paper-text: "Newsreader", "Papercut Arrows";
   --page-width: 984px;
   --page-gutter: clamp(24px, 4.5vw, 38px);
 }
@@ -22,14 +15,20 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--text);
-  font: 400 16px/1.5 var(--paper-text);
+  font: 500 16px/1.5 var(--display);
   -webkit-font-smoothing: antialiased;
 }
-/* Keep the homepage's typefaces when browser styles assign fonts to every element. */
-:root,
-#top,
-#top :where(*) {
-  font-family: var(--papercut-typeface, var(--paper-text)) !important;
+/* Layered important rules take precedence over unlayered author font overrides. */
+@layer papercut-typefaces {
+  :root,
+  #top,
+  #top :where(*) {
+    font-family: var(--papercut-typeface, var(--display)) !important;
+  }
+  .riso::before,
+  .riso::after {
+    font-family: inherit !important;
+  }
 }
 .riso,
 .news-date b {
@@ -561,8 +560,8 @@ h1 .riso {
   gap: 4px 10px;
 }
 .media-caption h3 {
-  font: 700 19px/1.2 var(--paper-text);
-  --papercut-typeface: var(--paper-text);
+  font: 700 19px/1.2 var(--display);
+  --papercut-typeface: var(--display);
 }
 .expand-media {
   border: 0;
