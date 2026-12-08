@@ -8,8 +8,8 @@
 }
 :root {
   --paper-text: "Newsreader", "Papercut Arrows";
-  --page-width: 1000px;
-  --page-gutter: clamp(20px, 4vw, 30px);
+  --page-width: 984px;
+  --page-gutter: clamp(24px, 4.5vw, 38px);
 }
 * {
   box-sizing: border-box;
