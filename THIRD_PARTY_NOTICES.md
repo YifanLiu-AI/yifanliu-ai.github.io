@@ -19,6 +19,10 @@ Bricolage Grotesque, Courier Prime and Rubik Mono One fonts are self-hosted
 WOFF2 files from Google Fonts (`ofl/bricolagegrotesque`, `ofl/courierprime`,
 `ofl/rubikmonoone`).
 Their SIL Open Font License notices are included under `assets/papercut/`.
+
+`assets/papercut/fonts/PapercutArrows.woff2` is a renamed two-glyph subset of
+`assets/fonts/playfair-display-variable.ttf` at weight 700. The original
+copyright and SIL Open Font License are in `assets/fonts/Playfair-Display-OFL.txt`.
 Institution logos and project media retain their existing sources and ownership.
 
 ## Previous homepage

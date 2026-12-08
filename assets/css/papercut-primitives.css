@@ -6,25 +6,32 @@
   src: url("../papercut/fonts/BricolageGrotesque.woff2") format("woff2");
   font-weight: 200 800;
   font-stretch: 75% 100%;
-  font-display: swap;
+  font-display: block;
 }
 @font-face {
   font-family: "Courier Prime";
   src: url("../papercut/fonts/CourierPrime-Regular.woff2") format("woff2");
   font-weight: 400;
-  font-display: swap;
+  font-display: block;
 }
 @font-face {
   font-family: "Courier Prime";
   src: url("../papercut/fonts/CourierPrime-Bold.woff2") format("woff2");
   font-weight: 700;
-  font-display: swap;
+  font-display: block;
 }
 @font-face {
   font-family: "Rubik Mono One";
   src: url("../papercut/fonts/RubikMonoOne-Regular.woff2") format("woff2");
   font-weight: 400;
-  font-display: swap;
+  font-display: block;
+}
+@font-face {
+  font-family: "Papercut Arrows";
+  src: url("../papercut/fonts/PapercutArrows.woff2") format("woff2");
+  font-weight: 700;
+  font-display: block;
+  unicode-range: U+2191, U+2197;
 }
 :root {
   --paper: #f3ede0;
@@ -35,9 +42,9 @@
   --fine: #36657c;
   --pink-text: #a7216d;
   --rule: #a3b4b6;
-  --display: Bricolage, "Arial Narrow", sans-serif;
-  --mono: "Courier Prime", "Courier New", monospace;
-  --stamp: "Rubik Mono One", "Arial Black", sans-serif;
+  --display: Bricolage, "Papercut Arrows";
+  --mono: "Courier Prime", "Papercut Arrows", Bricolage;
+  --stamp: "Rubik Mono One", "Papercut Arrows", Bricolage;
   color-scheme: light;
 }
 .riso {

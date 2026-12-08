@@ -14,6 +14,36 @@ body {
   font: 500 17px/1.55 var(--display);
   -webkit-font-smoothing: antialiased;
 }
+/* Keep the homepage's typefaces when browser styles assign fonts to every element. */
+:root,
+#top,
+#top :where(*) {
+  font-family: var(--papercut-typeface, var(--display)) !important;
+}
+.riso,
+.news-date b,
+.media-caption h3 {
+  --papercut-typeface: var(--display);
+}
+.mono,
+.github-link,
+.news-date,
+.project-media figcaption,
+.expand-media,
+.project-period,
+.project-links,
+.contact-scrap a,
+.close-dialog,
+.dialog-caption,
+.project-stamp > span,
+.project-stamp--ranking .venue-stack small {
+  --papercut-typeface: var(--mono);
+}
+.project-stamp,
+.project-stamp--ranking .venue-stack,
+.round-stamp text {
+  --papercut-typeface: var(--stamp);
+}
 body::after {
   content: "";
   position: fixed;
