@@ -1,7 +1,7 @@
 /* Responsive website composition using papercut-primitives.css.
    Layout adaptations: natural document flow, readable body copy and mobile stacking. */
 :root {
-  --page-width: 984px;
+  --page-width: 944px;
   --page-gutter: clamp(24px, 4.5vw, 38px);
 }
 * {
