@@ -72,7 +72,7 @@ layout: papercut-homepage
           {% if project.id == 'robosyn' %}<p class="project-stamp project-stamp--ranking"><span class="venue-stack">NeurIPS<small>2026</small></span><strong aria-label="3rd in the finals">#3</strong></p>{% elsif project.id == 'wrist' %}<p class="project-stamp"><strong>ICRA</strong><span>2027<br>UNDER REVIEW</span></p>{% else %}<p class="project-stamp project-stamp--ranking"><span class="venue-stack">ICRA<small>2026</small></span><strong>#17</strong></p>{% endif %}
         <div class="project-info">
           <p class="project-summary">{{ project.summary | escape }}</p>
-          <div class="project-meta"><p class="project-period">{{ project.meta | split: ' · ' | first }}</p>{% if project.authors != '' %}<p class="authors">{{ project.authors | escape | replace: "Yifan Liu", "<strong>Yifan Liu</strong>" | replace: "*", '<sup title="Equal contribution">*</sup>' }}</p>{% endif %}</div>
+          <div class="project-meta"><p class="project-period">{{ project.meta | split: ' · ' | first }}</p>{% include project-authors.html project=project %}</div>
           <div class="project-links">{% if project.url != '' %}<a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">Challenge website ↗</a>{% endif %}<a href="{{ project.code_url }}" target="_blank" rel="noopener noreferrer">{{ project.code_label }} ↗</a>{% if project.checkpoint_url != '' %}<a href="{{ project.checkpoint_url }}" target="_blank" rel="noopener noreferrer">Checkpoints ↗</a>{% endif %}</div>
         </div>
       </div>

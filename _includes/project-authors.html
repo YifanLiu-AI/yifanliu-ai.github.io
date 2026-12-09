@@ -1,0 +1,7 @@
+{%- if include.project.authors != '' -%}
+  {%- assign authors = include.project.authors | escape | replace: "Yifan Liu", "<strong>Yifan Liu</strong>" | replace: "*", '<sup title="Equal contribution">*</sup>' -%}
+  {%- if include.project.id == 'robosyn' -%}
+    {%- assign authors = authors | replace: "†", '<sup title="Project lead">†</sup>' | replace: "‡", '<sup title="Corresponding author">‡</sup>' -%}
+  {%- endif -%}
+  <p class="authors">{{ authors }}</p>
+{%- endif -%}

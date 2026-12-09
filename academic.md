@@ -58,7 +58,7 @@ permalink: /academic/
         <h3 id="project-title-{{ project.id }}">{{ project.title | escape }}</h3>
         <div class="project-info">
           <p class="project-meta">{{ project.meta | escape }}</p>
-          {% if project.authors != '' %}<p class="authors">{{ project.authors | escape | replace: "Yifan Liu", "<strong>Yifan Liu</strong>" | replace: "*", '<sup title="Equal contribution">*</sup>' }}</p>{% endif %}
+          {% include project-authors.html project=project %}
           <p>{{ project.summary | escape }}</p>
           <p class="project-links">{% if project.url != '' %}<a href="{{ project.url }}">Challenge website</a>{% endif %}<a href="{{ project.code_url }}">{{ project.code_label }}</a>{% if project.checkpoint_url != '' %}<a href="{{ project.checkpoint_url }}">Checkpoints</a>{% endif %}</p>
         </div>
