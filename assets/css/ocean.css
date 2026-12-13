@@ -73,7 +73,7 @@ a:hover { text-decoration: underline; }
 button { font: inherit; color: inherit; padding: 0; border: 0; background: none; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .icon { flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-#whale-water { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; opacity: .67; }
+#whale-water { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; opacity: 1; }
 main, .site-footer { max-width: 840px; margin-inline: auto; }
 main > section + section { margin-top: 50px; }
 .skip { position: fixed; z-index: 5; top: -100px; background: var(--page); padding: 10px; }
@@ -541,4 +541,10 @@ nav.measured a[aria-current] { background:transparent; }
 @media(max-width:350px) {
   #institutions .lab-list { --role-width:103px; --role-gap:5px; }
   .lab-guide, .lab-peers { font-size:12px; }
+}
+
+/* Keep the three whales inside the side margins on tablets. */
+@media screen and (min-width:681px) and (max-width:1079px) {
+  main, .masthead, .site-footer { max-width:78vw; }
+  .masthead nav a { padding-inline:10px; }
 }
