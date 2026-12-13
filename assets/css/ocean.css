@@ -260,7 +260,20 @@ nav a[aria-current] { color: var(--page); background: var(--accent); font-weight
 .expand-media:hover { text-decoration: underline; }
 .project-info p, .dialog-context p { margin-top: 7px; }
 
-/* The same venue row is cloned into the expanded project dialog. */
+/* Project list and expanded preview share the same summary. */
+.venue-line {
+  display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 9px;
+  margin-top:5px; color:var(--ink); font-size:14px; font-weight:600;
+}
+.venue-line span + span::before { content:"·"; margin-right:9px; color:var(--muted); }
+.venue-line .outcome { color:var(--accent); }
+.venue-line .pending { color:var(--muted); font-weight:500; }
+@media(max-width:370px) {
+  .venue-line { font-size:13px; column-gap:6px; }
+  .venue-line span + span::before { margin-right:6px; }
+}
+
+/* Alternate layouts retain their original badges. */
 .venue-row {
   display: flex;
   align-items: center;
@@ -504,7 +517,7 @@ nav.measured a[aria-current] { background:transparent; }
 #institutions .lab-copy { grid-column:2; display:block; min-width:0; }
 .lab-institution { display:block; font-size:15px; font-weight:600; line-height:23px; text-wrap:pretty; }
 .lab-institution b { color:var(--bronze); font-weight:800; }
-#institutions .lab-list { --role-width:88px; --role-gap:10px; }
+#institutions .lab-list { --role-width:112px; --role-gap:10px; }
 .lab-guide, .lab-peers {
   display:flex; flex-wrap:wrap; align-items:baseline; column-gap:var(--role-gap);
   font-size:13px; font-weight:550; line-height:24px; color:var(--accent);
@@ -524,4 +537,8 @@ nav.measured a[aria-current] { background:transparent; }
   #institutions .lab-list li > a { gap:10px; }
   #institutions .lab-list { --role-gap:7px; }
   .lab-peers { margin-left:59px; }
+}
+@media(max-width:350px) {
+  #institutions .lab-list { --role-width:103px; --role-gap:5px; }
+  .lab-guide, .lab-peers { font-size:12px; }
 }
