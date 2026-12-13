@@ -96,14 +96,7 @@ main > section + section { margin-top: 50px; }
 .masthead > * { pointer-events: auto; }
 .masthead.away:not(:focus-within) { transform: translateY(-110px); }
 .monogram { display: grid; place-items: center; width: 46px; height: 44px; justify-self: start; border-radius: 8px; }
-.monogram svg { display: block; width: 100%; height: auto; }
-[data-theme="dark"] .monogram path:first-of-type { fill: #f4e9da; }
-[data-theme="dark"] .monogram path:last-of-type { fill: #e5949b; }
-[data-theme="dark"] .monogram circle { fill: #d9b880; }
-@media (prefers-reduced-motion: no-preference) {
-  .monogram circle { transition: transform .22s ease; }
-  .monogram:is(:hover, :focus-visible) circle { transform: translate(1px, -5px); }
-}
+.monogram svg { display:block; width:min(100%,40px); height:auto; color:var(--accent); }
 nav a:hover { text-decoration: none; color: var(--accent); }
 .theme, .masthead nav {
   border: 1px solid var(--line);
@@ -161,6 +154,8 @@ nav a[aria-current] { color: var(--page); background: var(--accent); font-weight
 .meet { margin: 8px auto 0; width: calc(100% - 18px); min-height: 42px; gap: 10px; color: var(--ink); font-size: 15px; font-weight: 550; }
 .play-icon { width: 27px; height: 27px; border-radius: 50%; background: var(--accent); color: var(--page); display: grid; place-items: center; transition: transform .25s; }
 .play-icon svg { width: 14px; height: 14px; fill: currentColor; }
+.meet-status:empty { position:absolute; }
+.meet.showing-status > :is(.meet-label, .wave, time) { display:none; }
 .meet time { font: 12px ui-monospace, monospace; color: var(--muted); }
 .wave { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: space-around; height: 24px; color: var(--accent); opacity: .55; }
 .wave i { width: 2px; background: currentColor; border-radius: 2px; }
@@ -354,7 +349,12 @@ dialog::backdrop { background: rgb(32 12 19 / 52%); backdrop-filter: blur(6px); 
   dialog { padding: 14px; }
 }
 @media (max-width: 450px) {
-  .monogram { display: none; }
+  .monogram { width:30px; }
+  .masthead { gap:5px; }
+  nav a { padding:0 4px; font-size:12px; }
+}
+@media (max-width: 359px) {
+  .monogram { display:none; }
 }
 @media (max-width: 370px) {
   :root { --edge: 14px; }

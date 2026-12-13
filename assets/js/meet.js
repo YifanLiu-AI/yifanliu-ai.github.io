@@ -145,7 +145,20 @@ launch.addEventListener("pointermove", e=>{
 function resetWave() { for (const bar of wave.children) bar.style.scale=""; }
 launch.addEventListener("pointerleave",resetWave);
 reduced.addEventListener("change",resetWave);
-if (story.showModal) {
+const status = launch.querySelector(".meet-status");
+if (status) {
+  launch.hidden = false;
+  let resetTimer;
+  launch.addEventListener("click", () => {
+    clearTimeout(resetTimer);
+    launch.classList.add("showing-status");
+    status.textContent = "Coming soon";
+    resetTimer = setTimeout(() => {
+      status.textContent = "";
+      launch.classList.remove("showing-status");
+    }, 3500);
+  });
+} else if (story.showModal) {
   language(navigator.language.startsWith("zh") ? "zh-CN" : "en");
   launch.hidden = false;
   launch.addEventListener("click", () => {

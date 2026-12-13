@@ -12,29 +12,27 @@
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://yifanliu-ai.github.io/">
   <meta property="og:image" content="https://yifanliu-ai.github.io/assets/img/avatar.webp">
-  <link rel="icon" href="/assets/icons/yl.svg?v=20261213-12" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/yl.svg?v=20261213-27" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/Manrope-Latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Newsreader-Latin.woff2" as="font" type="font/woff2" crossorigin>
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem("yifan-theme") || "light"; } catch {}
   </script>
   
-  <link rel="stylesheet" href="/assets/css/ocean.css?v=20261213-24">
+  <link rel="stylesheet" href="/assets/css/ocean.css?v=20261213-25">
   <link rel="stylesheet" href="/assets/css/meet.css?v=20261213-13">
   <script defer src="/assets/js/ocean.js?v=20261213-21"></script>
   <script defer src="/assets/js/ascii-ocean.js?v=20261213-15"></script>
-  <script type="module" src="/assets/js/meet.js?v=20261213-21"></script>
+  <script type="module" src="/assets/js/meet.js?v=20261213-25"></script>
   <script defer src="/assets/js/ocean-project-media.js?v=20261213-21"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about">Skip to content</a>
   <canvas id="whale-water" aria-hidden="true"></canvas>
   <header class="masthead">
-    <a class="monogram" href="#top" aria-label="Yifan Liu, home"><svg aria-hidden="true" width="46" height="38" viewBox="0 0 64 52">
-<path fill="#511627" d="M2 7C13 6 20 10 24 20C28 10 35 6 46 7C43 18 36 23 29 25L24 41C23 45 19 47 13 46L19 25C10 23 5 17 2 7Z"/>
-<path fill="#8a2339" d="M40 23Q45 20 49 14L42 37C49 40 56 39 62 34C59 43 51 48 42 46Q34 44 28 46L34 26Z"/>
-<circle fill="#b38b52" cx="56" cy="23" r="3.6"/>
-</svg></a>
+    <a class="monogram" href="#top" aria-label="Yifan Liu, home"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="currentColor">
+      <g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14Q8 4 10 12T15 22L24 6C18 20 11 38 6 34S17 22 24 18C31 14 36 3 31 5S19 35 28 29L37 22"/></g>
+    </svg></a>
     <nav aria-label="Main navigation">
       <a href="#about" aria-current="location">About</a>
       <a href="#news">News</a>
@@ -50,12 +48,13 @@
   <main><section id="about" class="profile" aria-labelledby="name" tabindex="-1">
   <div class="portrait">
     <img src="/assets/img/avatar.webp" width="1024" height="1024" alt="Yifan Liu with a camera" fetchpriority="high" />
-    <button class="meet" type="button" aria-controls="story" aria-haspopup="dialog" hidden="">
+    <button class="meet" type="button" aria-label="Meet me" hidden>
       <span class="play-icon"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Play"></use></svg>
 </span>
-      Meet me
+      <span class="meet-label">Meet me</span>
       <span class="wave" aria-hidden="true"></span>
       <time datetime="PT36S">0:36</time>
+      <span class="meet-status" role="status"></span>
     </button>
   </div>
   <div class="bio">
