@@ -8,7 +8,7 @@ function mode(active){
 function prepare(){
  const dark=document.documentElement.dataset.theme==='dark';
  ink.dataset.theme=dark?'dark':'light';
- ink.dataset.palette=dark!==new URLSearchParams(location.search).has('swap')?'color':'wine';
+ ink.dataset.palette='color';
  drawPortrait(ink,120);mode(showInk);
 }
 new MutationObserver(()=>{if(sourcePhoto.naturalWidth&&depthPhoto.naturalWidth)prepare()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
