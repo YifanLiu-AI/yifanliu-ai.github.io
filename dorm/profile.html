@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yifan Liu | South China University of Technology</title>
+  <meta name="description" content="Yifan Liu is an undergraduate at SCUT interested in robot manipulation, vision-language-action models as tools for robot-use agents.">
+  <meta name="keywords" content="robotics, embodied intelligence, machine learning, academic homepage">
+  <link rel="canonical" href="https://yifanliu-ai.github.io/">
+  <meta property="og:title" content="Yifan Liu | Robot Learning">
+  <meta property="og:description" content="Robot manipulation, vision-language-action models as tools for robot-use agents.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://yifanliu-ai.github.io/">
+  <meta property="og:image" content="https://yifanliu-ai.github.io/assets/img/avatar.webp">
+  <link rel="icon" href="/assets/icons/yl.svg?v=20261213-27" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/Manrope-Latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Newsreader-Latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem("yifan-theme") || "light"; } catch {}
+  </script>
+  
+  <link rel="stylesheet" href="/assets/css/ocean.css?v=20261213-33">
+  <link rel="stylesheet" href="/assets/css/meet.css?v=20261213-13">
+  <script defer src="/assets/js/ocean.js?v=20261213-21"></script>
+  <script defer src="/assets/js/ascii-ocean.js?v=20261213-30"></script>
+  <script type="module" src="/assets/js/meet.js?v=20261213-25"></script>
+  <script defer src="/assets/js/ocean-project-media.js?v=20261213-21"></script>
+<style>
+#art { position:relative; display:block; width:100%; margin:auto; border-radius:12px; overflow:hidden; }
+#art img { display:block; width:100%; height:auto; }
+#art canvas { position:absolute; inset:0; pointer-events:none; opacity:0; transition:opacity 480ms cubic-bezier(.33,0,.25,1); }
+#art[aria-pressed="true"] canvas { opacity:1; transition:opacity 720ms cubic-bezier(.37,0,.23,1); }
+@media (max-width:680px) and (max-height:670px) { #art { max-width:132px; } }
+</style>
+  <script defer src="/portrait/draw.js?v=11"></script>
+  <script defer src="/portrait/home.js?v=12"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+  <canvas id="whale-water" aria-hidden="true"></canvas>
+  <header class="masthead">
+    <a class="monogram" href="#top" aria-label="Yifan Liu, home"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="currentColor">
+      <g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14Q8 4 10 12T15 22L24 6C18 20 11 38 6 34S17 22 24 18C31 14 36 3 31 5S19 35 28 29L37 22"/></g>
+    </svg></a>
+    <nav aria-label="Main navigation">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#news">News</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Switch to dark theme" hidden>
+      <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Moon"></use></svg>
+<svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Sun"></use></svg>
+
+    </button>
+  </header>
+  <main><section id="about" class="profile" aria-labelledby="name" tabindex="-1">
+  <div class="portrait">
+    <button id="art" aria-label="Toggle character portrait" aria-pressed="false"><img src="/portrait/street.png" width="1024" height="1024" alt="Yifan Liu with a camera" fetchpriority="high" /><canvas width="1248" height="1248" style="width:100%;border-radius:12px" aria-label="Yifan Liu ASCII"></canvas></button>
+    <button class="meet" type="button" aria-label="Meet me" hidden>
+      <span class="play-icon"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Play"></use></svg>
+</span>
+      <span class="meet-label">Meet me</span>
+      <span class="wave" aria-hidden="true"></span>
+      <time datetime="PT36S">0:36</time>
+      
+    </button>
+  </div>
+  <div class="bio">
+    <h1 id="name">Yifan Liu</h1>
+    <p class="degree">Mechanical engineering undergrad at <a href="https://www.scut.edu.cn/en/" title="South China University of Technology" target="_blank" rel="noopener noreferrer"><img src="/assets/img/scut-emblem-monochrome.png" width="18" height="18" alt="" />&nbsp;SCUT</a> <span>· Class of 2028</span></p>
+    <p>I study <strong>robot manipulation</strong>. I’m exploring how robot-use agents (RUAs) can use <strong>VLAs as tools</strong>.</p>
+    <p>What draws me to embodied AI is the idea that robots could take on everyday chores and give people more freedom to enjoy a movie, listen to music, or travel.</p>
+    <p class="seeking">I’m looking for PhD or MPhil opportunities in robotics.</p>
+    <div class="contact" id="contact">
+      <a aria-label="Email Yifan Liu" href="mailto:yifanliu.ai@gmail.com"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Mail"></use></svg><span class="address">yifanliu.ai@gmail.com</span></a>
+      <button class="copy" aria-label="Copy email" title="Copy email" type="button" hidden=""><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Copy"></use></svg>
+<svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Check"></use></svg>
+</button>
+      <span role="status"></span>
+      <a aria-label="Yifan Liu on GitHub" href="https://github.com/YifanLiu-AI" target="_blank" rel="noopener noreferrer"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Github"></use></svg><span class="address">github.com/YifanLiu-AI</span></a>
+      <span class="location"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Guangzhou, China</span>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="news">
+  <h2 id="news" tabindex="-1">News</h2>
+  <ol class="news-list">
+    <li>
+      <time datetime="2026-12-11">Dec. 2026</time>
+      <span class="news-mark" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4m-4 0h8"/></svg>
+      </span>
+      <span>Our <a class="report-link" href="https://arxiv.org/abs/2612.14281" target="_blank" rel="noopener noreferrer">technical report</a> was selected for an oral at <a href="https://nips.cc/virtual/2026/loc/sydney/competition/137687" target="_blank" rel="noopener noreferrer">NeurIPSW 2026</a>.</span>
+    </li>
+    <li class="news-award">
+      <time datetime="2026-12-11">Dec. 2026</time>
+      <span class="news-mark" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2v2a5 5 0 0 0 5 5m11-7h4v2a5 5 0 0 1-5 5M12 15v5m-5 1h10"/></svg>
+      </span>
+      <span>Co-led the team to <strong class="rank">3rd</strong> worldwide at <a href="https://robosyn-bench.net/" target="_blank" rel="noopener noreferrer">NeurIPS 2026@RoboSyn Challenge</a>&nbsp;($2,000).</span>
+    </li>
+    <li>
+      <time datetime="2026-09-16">Sep. 2026</time>
+      <span class="news-mark" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5ZM14 3v5h5M9 12h6m-6 4h4"/></svg>
+      </span>
+      <span>Second-author paper under review at <a href="#project-wrist">ICRA 2027</a>.</span>
+    </li>
+    <li>
+      <time datetime="2026-04-30">Apr. 2026</time>
+      <span class="news-mark" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M5 22V4m0 1c6-6 9 4 16-1v11c-7 5-10-5-16 1"/></svg>
+      </span>
+      <span>Ranked <strong class="rank">17th</strong> worldwide at <a href="#project-lehome">ICRA 2026@LeHome Challenge</a>.</span>
+    </li>
+  </ol>
+</section>
+
+<section aria-labelledby="experience">
+  <header class="experience-head">
+    <h2 id="experience" tabindex="-1">Experience</h2>
+  </header>
+  <div id="institutions">
+    <div class="coast">
+      <svg viewBox="0 0 400 320" preserveAspectRatio="none" role="group" aria-label="Institution locations along the southeast coast of China">
+        <a class="city" data-place="3" href="https://thudzj.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Shanghai · Zhijie Deng (opens in a new tab)">
+          <circle class="halo" cx="265.8" cy="50.4" r="8"/>
+          <circle class="pin" cx="265.8" cy="50.4" r="2.9"/>
+          <rect x="271" y="33" width="108" height="34" fill="transparent"/>
+          <text x="278" y="55" text-anchor="start">Shanghai</text>
+        </a>
+        <a class="city" data-place="1" href="https://www2.scut.edu.cn/wusie_en/2022/0712/c25923a490131/page.htm" target="_blank" rel="noopener noreferrer" aria-label="Guangzhou · Huiping Zhuang (opens in a new tab)">
+          <circle class="halo" cx="77" cy="257.8" r="8"/>
+          <circle class="pin" cx="77" cy="257.8" r="2.9"/>
+          <rect x="22" y="211" width="110" height="36" fill="transparent"/>
+          <text x="76" y="236" text-anchor="middle">Guangzhou</text>
+        </a>
+        <a class="city" data-place="2" href="https://www.slai.edu.cn/en/teacher/530" target="_blank" rel="noopener noreferrer" aria-label="Shenzhen · Hui Cheng (opens in a new tab)">
+          <circle class="halo" cx="95.4" cy="272.6" r="8"/>
+          <circle class="pin" cx="95.4" cy="272.6" r="2.9"/>
+          <rect x="107" y="246" width="108" height="34" fill="transparent"/>
+          <text x="116" y="269" text-anchor="start">Shenzhen</text>
+        </a>
+        <a class="city" data-place="0" href="https://wentao.live/" target="_blank" rel="noopener noreferrer" aria-label="Hong Kong · Wentao Zhu (opens in a new tab)">
+          <circle class="halo" cx="97.9" cy="278.8" r="8"/>
+          <circle class="pin" cx="97.9" cy="278.8" r="2.9"/>
+          <rect x="43" y="286" width="110" height="33" fill="transparent"/>
+          <text x="98" y="306" text-anchor="middle">Hong Kong</text>
+        </a>
+      </svg>
+    </div>
+    <ul class="lab-list">
+<li data-place="3">
+        <a href="https://thudzj.github.io/" target="_blank" rel="noopener noreferrer" title="Zhijie Deng — academic profile (opens in a new tab)" aria-label="Zhijie Deng, Shanghai (opens in a new tab)">
+          <span class="lab-mark mark-sjtu" aria-hidden="true"></span>
+          <span class="lab-copy">
+            <span class="lab-institution"><b>S</b>hanghai <b>J</b>iao <b>T</b>ong <b>U</b>niversity</span>
+            <span class="lab-guide"><span>Mentored by</span>Zhijie Deng</span>
+          </span>
+        </a>
+        <div class="lab-peers">
+          <span>Collaborated with</span>
+          <span class="lab-names"><a href="https://github.com/88runaway" target="_blank" rel="noopener noreferrer" aria-label="Jianbo Zhou (opens in a new tab)">Jianbo</a></span>
+        </div>
+      </li>
+      <li data-place="1">
+        <a href="https://www2.scut.edu.cn/wusie_en/2022/0712/c25923a490131/page.htm" target="_blank" rel="noopener noreferrer" title="Huiping Zhuang — academic profile (opens in a new tab)" aria-label="Huiping Zhuang, Guangzhou (opens in a new tab)">
+          <svg class="lab-mark mark-gzic" viewBox="30 14 550 550" width="64" height="64" aria-hidden="true">
+            <defs>
+              <filter id="gzic-ink" filterUnits="userSpaceOnUse" x="30" y="14" width="550" height="550" color-interpolation-filters="sRGB">
+                <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 -1.35 0 1.29 0"/>
+              </filter>
+              <mask id="gzic-mask" maskUnits="userSpaceOnUse" x="30" y="14" width="550" height="550">
+                <image href="/assets/img/gzic-official.jpg" width="2753" height="578" filter="url(#gzic-ink)"/>
+              </mask>
+            </defs>
+            <circle cx="305" cy="289" r="275" fill="currentColor" mask="url(#gzic-mask)"/>
+          </svg>
+          <span class="lab-copy">
+            <span class="lab-institution"><b>S</b>outh <b>C</b>hina <b>U</b>niversity of <b>T</b>echnology</span>
+            <span class="lab-guide"><span>Mentored by</span>Huiping Zhuang</span>
+          </span>
+        </a>
+        <div class="lab-peers">
+          <span>Collaborated with</span>
+          <span class="lab-names"><a href="https://oplisty.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Zepeng Lin (opens in a new tab)">Zepeng</a> and <a href="https://innovationasuna.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Yinuo Ge (opens in a new tab)">Yinuo</a></span>
+        </div>
+      </li>
+      <li data-place="2">
+        <a href="https://www.slai.edu.cn/en/teacher/530" target="_blank" rel="noopener noreferrer" title="Hui Cheng — academic profile (opens in a new tab)" aria-label="Hui Cheng, Shenzhen (opens in a new tab)">
+          <svg class="lab-mark mark-slai" viewBox="0 0 480 480" width="64" height="64" aria-hidden="true">
+            <defs>
+              <filter id="slai-ink" filterUnits="userSpaceOnUse" x="0" y="0" width="480" height="480" color-interpolation-filters="sRGB">
+                <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 -1.35 0 1.29 0"/>
+              </filter>
+              <mask id="slai-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="480" height="480">
+                <image href="/assets/img/slai-original.jpg" width="480" height="480" filter="url(#slai-ink)"/>
+              </mask>
+            </defs>
+            <circle cx="240" cy="240" r="240" fill="currentColor" mask="url(#slai-mask)"/>
+          </svg>
+          <span class="lab-copy">
+            <span class="lab-institution"><b>S</b>henzhen <b>L</b>oop <b>A</b>rea <b>I</b>nstitute</span>
+            <span class="lab-guide"><span>Mentored by</span>Hui Cheng</span>
+          </span>
+        </a>
+        <div class="lab-peers">
+          <span>Collaborated with</span>
+          <span class="lab-names"><a href="https://github.com/Robojiang" target="_blank" rel="noopener noreferrer" aria-label="Haitao Jiang (opens in a new tab)">Haitao</a></span>
+        </div>
+      </li>
+        <li data-place="0">
+        <a href="https://wentao.live/" target="_blank" rel="noopener noreferrer" title="Wentao Zhu — adjunct faculty at PolyU (opens in a new tab)" aria-label="Wentao Zhu, Hong Kong (opens in a new tab)">
+          <span class="lab-mark mark-polyu" aria-hidden="true"></span>
+          <span class="lab-copy">
+            <span class="lab-institution">The Hong Kong <b>Poly</b>technic <b>U</b>niversity</span>
+            <span class="lab-guide"><span>Mentored by</span>Wentao Zhu</span>
+          </span>
+        </a>
+        <div class="lab-peers">
+          <span>Collaborated with</span>
+          <span class="lab-names"><a href="https://wozhendetainanle.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Chengtai Li (opens in a new tab)">Chengtai</a> and <a href="https://yangyi-guo.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Yangyi Guo (opens in a new tab)">Yangyi</a></span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="projects">
+  <h2 id="projects" tabindex="-1">Projects</h2>
+  <div class="project-list">
+    
+    <article class="project project--slatrimix" id="robosyn-presentation" aria-labelledby="spotlight-title" tabindex="-1">
+      <figure class="project-media">
+        <div class="media-frame">
+          <video controls="" playsinline="" preload="none" poster="/assets/img/slatrimix-title.jpg" aria-label="SLA-TriMix competition oral presentation">
+            <source src="/assets/video/robosyn-finalist-presentation.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="/assets/video/robosyn-finalist-presentation.mp4" target="_blank" rel="noopener noreferrer">Open the presentation video</a>.
+          </video>
+        </div>
+        <figcaption><button type="button" class="expand-media" data-project="slatrimix" aria-label="Expand SLA-TriMix" hidden="">Expand preview</button></figcaption>
+        <p class="media-error" hidden="">Preview unavailable. <a href="/assets/video/robosyn-finalist-presentation.mp4" target="_blank" rel="noopener noreferrer">Open video</a></p>
+      </figure>
+      <div>
+        <h3 id="spotlight-title">SLA-TriMix</h3>
+        <div class="project-info">
+          <div class="venue-line">
+            <span>NeurIPS 2026 Workshop</span>
+            <span class="outcome">Oral presentation</span>
+          </div>
+          <p class="project-meta">December 2026 · Team MIAA-HCC</p>
+          <p class="authors">Yinuo Ge<sup title="Equal contribution">*</sup>, <strong>Yifan Liu</strong><sup title="Equal contribution">*</sup>, Wei Shan<sup title="Equal contribution">*</sup>, Zepeng Lin<sup title="Equal contribution">*</sup><sup title="Project lead">†</sup>, Muyang Li<sup title="Equal contribution">*</sup>, Qichao Zhao<sup title="Equal contribution">*</sup>, Cen Chen<sup title="Corresponding author">‡</sup>, Huiping Zhuang<sup title="Corresponding author">‡</sup></p>
+          <p>SLA-TriMix: A RoboSynChallenge Technical Report</p>
+          <p class="project-links"><a href="https://nips.cc/virtual/2026/loc/sydney/competition/137687" target="_blank" rel="noopener noreferrer">Official competition</a><a href="https://arxiv.org/abs/2612.14281" target="_blank" rel="noopener noreferrer">arXiv report</a></p>
+        </div>
+      </div>
+    </article>
+
+    <article class="project project--robosyn" id="project-robosyn" aria-labelledby="project-title-robosyn" tabindex="-1">
+      <figure class="project-media">
+        <div class="media-frame">
+          
+          <picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/img/robosyn-sample-loading-poster.webp" /><img src="/assets/video/robosyn-sample-loading-3x.gif" alt="Sample loading" data-original-video="https://robosyn-bench.net/static/assets/real-evaluation-videos/cobotmagic_Real_sample_loading.mp4" data-poster="/assets/img/robosyn-sample-loading-poster.webp" width="480" height="270" loading="lazy" decoding="async" /></picture>
+          
+        </div>
+        <figcaption><button type="button" class="expand-media" data-project="robosyn" aria-label="Expand RoboSyn Challenge" hidden="">Expand preview</button></figcaption>
+        <p class="media-error" hidden="">Preview unavailable. <a href="https://robosyn-bench.net/static/assets/real-evaluation-videos/cobotmagic_Real_sample_loading.mp4" target="_blank" rel="noopener noreferrer">Open video</a></p>
+      </figure>
+      <div>
+        <h3 id="project-title-robosyn">RoboSyn Challenge</h3>
+        <div class="project-info">
+          <div class="venue-line">
+            <span>NeurIPS 2026</span>
+            <span class="outcome">3rd worldwide</span>
+          </div>
+          <p class="project-meta">August–October 2026 · MIAA-HCC</p>
+          <p>Team MIAA-HCC used pi0.5 SFT, perception and planning, and policy residual corrections.</p>
+          <p class="project-links"><a href="https://robosyn-bench.net/" target="_blank" rel="noopener noreferrer">Challenge website</a><a href="https://huggingface.co/innovationasuna/robosynchallenge-checkpoint" target="_blank" rel="noopener noreferrer">Checkpoints</a></p>
+        </div>
+      </div>
+    </article>
+
+    <article class="project project--wrist" id="project-wrist" aria-labelledby="project-title-wrist" tabindex="-1">
+      <figure class="project-media">
+        <div class="media-frame">
+          
+          <img src="/assets/img/twinpath-drawer-pair.webp" alt="TwinPath Wrist drawer retrieval" width="1005" height="369" loading="lazy" decoding="async" />
+          
+        </div>
+        <figcaption><button type="button" class="expand-media" data-project="wrist" aria-label="Expand TwinPath Wrist" hidden="">Expand preview</button></figcaption>
+        <p class="media-error" hidden="">Preview unavailable. <a href="/assets/img/twinpath-drawer-pair.webp" target="_blank" rel="noopener noreferrer">Open image</a></p>
+      </figure>
+      <div>
+        <h3 id="project-title-wrist">TwinPath Wrist</h3>
+        <div class="project-info">
+          <div class="venue-line">
+            <span>ICRA 2027</span>
+            <span class="pending">Under review</span>
+          </div>
+          <p class="project-meta">June–September 2026 · Main conference submission</p>
+          <p class="authors">Haitao Jiang, <strong>Yifan Liu</strong>, Yanbin Chang, Wei Zhang, Xiaogang Xiong, Hui Cheng†</p>
+          <p>real2real pipeline infra spanning teleoperation, data collection, training, and deployment.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="project project--lehome" id="project-lehome" aria-labelledby="project-title-lehome" tabindex="-1">
+      <figure class="project-media">
+        <div class="media-frame">
+          
+          <picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/img/lehome-folding-poster.webp" /><img src="/assets/video/lehome-folding-3x.gif" alt="Garment folding" data-original-video="/assets/video/lehome-folding.mp4" data-poster="/assets/img/lehome-folding-poster.webp" width="480" height="270" loading="lazy" decoding="async" /></picture>
+          
+        </div>
+        <figcaption><button type="button" class="expand-media" data-project="lehome" aria-label="Expand LeHome Challenge" hidden="">Expand preview</button></figcaption>
+        <p class="media-error" hidden="">Preview unavailable. <a href="/assets/video/lehome-folding.mp4" target="_blank" rel="noopener noreferrer">Open video</a></p>
+      </figure>
+      <div>
+        <h3 id="project-title-lehome">LeHome Challenge</h3>
+        <div class="project-info">
+          <div class="venue-line">
+            <span>ICRA 2026</span>
+            <span class="outcome">17th worldwide</span>
+          </div>
+          <p class="project-meta">November 2025–May 2026 · Ebtech-MIAA · Simulation track</p>
+          
+          <p>Team Ebtech-MIAA · X-VLA data flywheel and policy tuning through a closed-loop pipeline with SR feedback.</p>
+          <p class="project-links"><a href="https://github.com/lehome-official/lehome-challenge" target="_blank" rel="noopener noreferrer">Official challenge repo</a></p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+  <footer class="site-footer">
+    <div>© 2026 Yifan Liu · Guangzhou, China<br>
+      Design &amp; ASCII whales adapted from <a href="https://w-r-s.github.io/" target="_blank" rel="noopener noreferrer">Rongsheng Wang’s homepage</a>.
+    </div>
+    <div class="editions">
+      <a href="#top" title="Back to top" aria-label="Back to top"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#ArrowUp"></use></svg>
+</a>
+    </div>
+  </footer>
+  <dialog id="story" lang="zh-CN" aria-label="Meet Yifan Liu">
+  <div class="story-inner">
+    <header>
+      <div class="track" role="group" aria-label="Chapters"><button type="button" class="chapter"><i></i></button><button type="button" class="chapter"><i></i></button><button type="button" class="chapter"><i></i></button><button type="button" class="chapter"><i></i></button></div>
+      <div class="language" role="group" aria-label="语言 / Language">
+        <button type="button" data-lang="zh-CN" lang="zh-CN" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" data-action="close" autofocus><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#X"></use></svg>
+</button>
+    </header>
+    <div class="scene">
+      <canvas width="640" height="280" aria-hidden="true"></canvas>
+      <div class="slides" aria-live="polite" aria-atomic="true">
+        <section data-scene="arms">
+          <h2>Yifan Liu</h2>
+          <p lang="zh-CN">我在华南理工大学读本科。我目前感兴趣的是，让机器人使用智能体（RUA）把视觉语言动作模型（VLA）当作工具来调用。</p>
+          <p lang="en">I’m an undergraduate at SCUT. I’m currently interested in VLAs as tools for robot-use agents (RUAs).</p>
+        </section>
+        <section data-scene="sample" hidden>
+          <h2><a href="#project-robosyn">RoboSyn Challenge <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#ArrowRight"></use></svg>
+</a></h2>
+          <p lang="zh-CN">在 NeurIPS 2026 RoboSyn 挑战赛中，我和队友共同带领 MIAA-HCC 队拿到决赛第三名、二等奖。样本装载是其中一项任务。</p>
+          <p lang="en">I co-led MIAA-HCC at the NeurIPS 2026 RoboSyn Challenge. We placed third in the finals and won Second Prize. One of the tasks was loading samples.</p>
+        </section>
+        <section data-scene="drawer" hidden>
+          <h2><a href="#project-wrist">TwinPath Wrist <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#ArrowRight"></use></svg>
+</a></h2>
+          <p lang="zh-CN">让机器人从抽屉里取出物品，训练只是其中一步。我参与搭建了从遥操作、采集示范到训练和真机部署的整套流程。</p>
+          <p lang="en">Retrieving an object from a drawer starts with a demonstration. I worked on the pipeline from teleoperation and data collection to training and deployment on real robots.</p>
+        </section>
+        <section data-scene="fold" hidden>
+          <h2><a href="#project-lehome">LeHome Challenge <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#ArrowRight"></use></svg>
+</a></h2>
+          <p lang="zh-CN">衣服每折一次，形状就会变。我们用任务成功率来指导下一轮数据采集和策略调整，在 ICRA 2026 LeHome 仿真赛中获得全球第 17 名。</p>
+          <p lang="en">A shirt changes shape with every fold. We used success rates to guide data collection and policy tuning, ranking 17th worldwide in the ICRA 2026 LeHome simulation challenge.</p>
+        </section>
+      </div>
+    </div>
+    <footer>
+      <button type="button" data-action="previous"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#ArrowLeft"></use></svg>
+</button>
+      <button type="button" data-action="play"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Play"></use></svg>
+<svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Pause"></use></svg>
+<svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#RotateCcw"></use></svg>
+</button>
+      <button type="button" data-action="next"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#ArrowRight"></use></svg>
+</button>
+    </footer>
+  </div>
+</dialog>
+
+  <dialog class="media-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <h2 id="dialog-title">Project demo</h2>
+      <button type="button" class="close-dialog" aria-label="Close preview" title="Close"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#X"></use></svg>
+</button>
+    </div>
+    <div class="dialog-media"></div>
+    <p class="dialog-caption"></p>
+    <div class="dialog-context"></div>
+  </dialog>
+<script>
+(() => {
+ const notify=key=>{if(window.parent!==window)window.parent.postMessage({desk:key},location.origin)};
+ // Handle local fragments inside the embedded profile independently of the parent file path.
+ document.addEventListener('click',event=>{
+  const a=event.target.closest('a[href^="#"]');
+  if(!a)return;
+  const target=document.getElementById(a.getAttribute('href').slice(1));if(!target)return;
+  event.preventDefault();
+  if(a.closest('dialog[open]'))a.closest('dialog').close();
+  target.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  if(target.hasAttribute('tabindex'))target.focus({preventScroll:true});
+ });
+ document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!document.querySelector('dialog[open]'))notify('back')
+ });
+ window.addEventListener('message',e=>{
+  if(e.origin!==location.origin||e.source!==parent||e.data?.desk!=='sleep')return;
+  document.querySelectorAll('video,audio').forEach(v=>v.pause());
+  document.querySelectorAll('dialog[open]').forEach(d=>d.close());
+ });
+ notify('ready');
+})();</script>
+</body>
+</html>
