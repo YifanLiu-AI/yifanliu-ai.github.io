@@ -548,3 +548,16 @@ nav.measured a[aria-current] { background:transparent; }
   main, .masthead, .site-footer { max-width:78vw; }
   .masthead nav a { padding-inline:10px; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .city:is(:hover, :focus-visible, .linked) .halo {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.3;
+    animation: coast-ripple 1.45s ease-out 2;
+  }
+  @keyframes coast-ripple {
+    from { transform: scale(.52); opacity: .68; }
+    to { transform: scale(1.85); opacity: 0; }
+  }
+}
