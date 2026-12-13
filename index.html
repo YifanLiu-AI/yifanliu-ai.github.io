@@ -25,6 +25,15 @@
   <script defer src="/assets/js/ascii-ocean.js?v=20261213-30"></script>
   <script type="module" src="/assets/js/meet.js?v=20261213-25"></script>
   <script defer src="/assets/js/ocean-project-media.js?v=20261213-21"></script>
+<style>
+#art { position:relative; display:block; width:100%; margin:auto; border-radius:12px; overflow:hidden; }
+#art img { display:block; width:100%; height:auto; }
+#art canvas { position:absolute; inset:0; pointer-events:none; opacity:0; transition:opacity 480ms cubic-bezier(.33,0,.25,1); }
+#art[aria-pressed="true"] canvas { opacity:1; transition:opacity 720ms cubic-bezier(.37,0,.23,1); }
+@media (max-width:680px) and (max-height:670px) { #art { max-width:132px; } }
+</style>
+  <script defer src="/portrait/draw.js?v=9"></script>
+  <script defer src="/portrait/home.js?v=9"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about">Skip to content</a>
@@ -47,7 +56,7 @@
   </header>
   <main><section id="about" class="profile" aria-labelledby="name" tabindex="-1">
   <div class="portrait">
-    <img src="/assets/img/avatar.webp" width="1024" height="1024" alt="Yifan Liu with a camera" fetchpriority="high" />
+    <button id="art" aria-label="Toggle character portrait" aria-pressed="false"><img src="/portrait/street.png" width="1024" height="1024" alt="Yifan Liu with a camera" fetchpriority="high" /><canvas width="1248" height="1248" style="width:100%;border-radius:12px" aria-label="Yifan Liu ASCII"></canvas></button>
     <button class="meet" type="button" aria-label="Meet me" hidden>
       <span class="play-icon"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="/assets/icons/ocean.svg#Play"></use></svg>
 </span>
