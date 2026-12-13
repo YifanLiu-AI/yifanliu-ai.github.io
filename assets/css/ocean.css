@@ -214,7 +214,7 @@ nav a[aria-current] { color: var(--page); background: var(--accent); font-weight
   row-gap: 24px;
   margin-top: 24px;
 }
-.lab-list a {
+.lab-list li > a {
   height: 100%;
   align-content: start;
   border-radius: 8px;
@@ -237,9 +237,9 @@ nav a[aria-current] { color: var(--page); background: var(--accent); font-weight
   text-wrap: balance;
 }
 .lab-list .lab-mark { width: 64px; height: 64px; display: block; object-fit: contain; transition: transform .22s ease; }
-.lab-list a:focus-visible { outline-offset: 4px; }
-.lab-list a:is(:hover,:focus-visible) { color: var(--accent); text-decoration: none; }
-.lab-list a:is(:hover,:focus-visible) .lab-mark { transform: translateY(-3px); }
+.lab-list li > a:focus-visible { outline-offset: 4px; }
+.lab-list li > a:is(:hover,:focus-visible) { color: var(--accent); text-decoration: none; }
+.lab-list li > a:is(:hover,:focus-visible) .lab-mark { transform: translateY(-3px); }
 /* Use one ink scale for the four emblems, independent of link hover. */
 .mark-gzic { color: #802739; }
 .mark-slai { color: #9e394c; }
@@ -347,7 +347,7 @@ dialog::backdrop { background: rgb(32 12 19 / 52%); backdrop-filter: blur(6px); 
   .news-list li:not(:last-child)::before { left: 14px; }
   .news-list time { font-size: 13px; }
   .lab-list { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 20px; }
-  .lab-list a { gap: 8px; font-size: 15px; }
+  .lab-list li > a { gap: 8px; font-size: 15px; }
   .lab-school { font-size: 13px; padding-inline: 4px; }
   .lab-list .lab-mark { width: 56px; height: 56px; }
   .project { grid-template-columns: 1fr; gap: 9px; }
@@ -417,7 +417,7 @@ nav.measured a[aria-current] { background:transparent; }
   .meet .play-icon { transition:transform .19s ease-out, translate .18s ease-out; }
   :is(.theme,.copy,.contact a,.close-dialog,.editions a,#story button):active .icon,
   .meet:active .play-icon { transform:translateY(1.5px); transition-duration:55ms; }
-  .lab-list a:active .lab-mark { transform:translateY(-1px); transition-duration:65ms; }
+  .lab-list li > a:active .lab-mark { transform:translateY(-1px); transition-duration:65ms; }
   .project-links a:active, .news-list a:active, .expand-media:active { color:var(--accent); opacity:.76; }
   .contact .address { opacity:0; transform:translateY(-4px); transition:opacity .14s,transform .18s; }
   .contact a:is(:hover,:focus-visible) .address { opacity:1; transform:none; }
@@ -480,33 +480,48 @@ nav.measured a[aria-current] { background:transparent; }
 .city:focus-visible text { text-decoration:underline; }
 #institutions .linked a { color:var(--accent); }
 #institutions .lab-list { display:block; margin:0; }
+#institutions .lab-list li { position:relative; padding-block:9px; }
 #institutions li + li { border-top:1px solid var(--line); }
-#institutions .lab-list a {
-  min-height:74px; padding:10px 3px; gap:15px; grid-template-columns:46px minmax(0,1fr) 16px;
+#institutions .lab-list li > a {
+  height:auto; padding:0 3px; gap:15px; grid-template-columns:46px minmax(0,1fr) 16px;
   text-align:left; align-content:center; align-items:center; justify-items:start;
 }
-#institutions .lab-list a::after { content:"↗"; color:var(--muted); font:16px Arial,sans-serif; opacity:.55; }
-#institutions .lab-mark { width:46px; height:46px; }
-#institutions .lab-school { max-width:none; padding:0; font-size:13px; margin:3px 0 0; }
-.lab-city { font-size:12px; color:var(--muted); font-weight:500; }
-.lab-city::before { content:" · "; }
-.linked .lab-city { color:var(--accent); }
-#institutions .lab-list li.linked a::after { color:var(--accent); opacity:1; }
+#institutions .lab-list li > a::after { content:"↗"; color:var(--muted); font:16px Arial,sans-serif; opacity:.55; }
+#institutions .lab-mark, #institutions .lab-list li > a::after {
+  position:absolute; inset-block:0; margin-block:auto;
+}
+#institutions .lab-mark { left:3px; width:46px; height:46px; }
+#institutions .lab-list li > a::after { right:3px; width:16px; height:1em; line-height:1; }
+#institutions .lab-list li.linked > a::after { color:var(--accent); opacity:1; }
 @media (prefers-reduced-motion:no-preference) {
-  .city text, .city .halo, .lab-list a::after, .lab-list a { transition:opacity .2s,transform .22s,fill .2s,color .18s; }
-  #institutions .lab-list li.linked a::after { transform:translate(2px,-2px); }
+  .city text, .city .halo, .lab-list li > a::after, .lab-list li > a { transition:opacity .2s,transform .22s,fill .2s,color .18s; }
+  #institutions .lab-list li.linked > a::after { transform:translate(2px,-2px); }
 }
 .lab-list .mark-eit { color:#b51f2d; border-radius:0; }
 [data-theme="dark"] .mark-eit { color:#ef8285; }
 .mark-polyu { color:#771934; --seal:url("../img/polyu-mark.svg"); }
 [data-theme="dark"] .mark-polyu { color:#ed9fa8; }
-#institutions .lab-copy { display:block; min-width:0; }
-#institutions .lab-city { white-space:nowrap; }
-#institutions .lab-city::before { content:"·"; margin-inline:.48em; }
-#institutions .lab-school { line-height:1.45; text-wrap:pretty; }
+#institutions .lab-copy { grid-column:2; display:block; min-width:0; }
+.lab-institution { display:block; font-size:15px; font-weight:600; line-height:23px; text-wrap:pretty; }
+.lab-institution b { color:var(--bronze); font-weight:800; }
+#institutions .lab-list { --role-width:88px; --role-gap:10px; }
+.lab-guide, .lab-peers {
+  display:flex; flex-wrap:wrap; align-items:baseline; column-gap:var(--role-gap);
+  font-size:13px; font-weight:550; line-height:24px; color:var(--accent);
+}
+.lab-guide > span, .lab-peers > span:first-child {
+  flex:none; width:var(--role-width); color:var(--muted); font-weight:400;
+}
+.lab-peers { margin:0 3px 0 64px; }
+.lab-peers a { white-space:nowrap; }
+.lab-names { color:var(--muted); font-weight:400; }
+.lab-names a { font-weight:550; }
+.lab-list li > a:is(:hover,:focus-visible) .lab-guide { text-decoration:underline; text-underline-offset:4px; }
 @media(max-width:800px) {
   #institutions { grid-template-columns:1fr; gap:10px; }
   .coast { width:min(100%,380px); margin:auto; }
   .city text { font-size:17px; }
-  #institutions .lab-list a { gap:10px; }
+  #institutions .lab-list li > a { gap:10px; }
+  #institutions .lab-list { --role-gap:7px; }
+  .lab-peers { margin-left:59px; }
 }
